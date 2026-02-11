@@ -108,7 +108,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   };
 
   const verifyPin = () => {
-    if (pinInput === '4501') {
+    if (pinInput === '0140') {
         setIsPinVerified(true);
         setShowPinScreen(false);
         if (pendingTab) setActiveTab(pendingTab as any);
